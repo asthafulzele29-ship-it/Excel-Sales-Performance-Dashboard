@@ -32,6 +32,10 @@ Project Preview
 
 This dashboard provides a visual representation of sales performance and helps identify high-performing sales executives.
 
+Dashboard Preview
+
+![Excel Dashboard](dashboard.png)
+
 Author
 
 
