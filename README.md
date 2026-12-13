@@ -33,9 +33,9 @@ Project Preview
 This dashboard provides a visual representation of sales performance and helps identify high-performing sales executives.
 
 Author
+
+
 Astha Fulzele
 B.Tech - Information Technology
 
 
-
-Asthaech – Information Technology
